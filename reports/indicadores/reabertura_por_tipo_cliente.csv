@@ -1,0 +1,11 @@
+tipo_cliente,linha_produto,chamados_resolvidos,pct_reabertura,media_h_resolucao,valor_medio_pedido
+Produtor,Defensivos,976,9.0,24.0,20255.0
+Produtor,Inoculantes,250,8.4,24.5,19866.0
+Produtor,Sementes,1129,8.0,24.3,20589.0
+Produtor,Fertilizantes,1274,6.9,27.2,21906.0
+Produtor,Nutrição foliar,350,6.3,27.4,21316.0
+Revenda,Inoculantes,97,10.3,25.2,77000.0
+Revenda,Sementes,454,9.5,24.0,62673.0
+Revenda,Nutrição foliar,119,8.4,26.0,55175.0
+Revenda,Defensivos,445,8.3,27.4,56760.0
+Revenda,Fertilizantes,557,7.7,20.9,61757.0

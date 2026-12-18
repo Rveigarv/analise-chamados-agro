@@ -1,0 +1,7 @@
+canal,meta_horas_uteis,periodo_safra,chamados,sem_resposta_registrada,dentro_do_sla,pct_sla_1a_resposta
+Telefone,1.0,Entressafra,1228,35,1126,94.4
+Telefone,1.0,Plantio (pico),1554,37,1323,87.2
+Mensagem,4.0,Entressafra,1530,32,1253,83.6
+Mensagem,4.0,Plantio (pico),1901,50,1352,73.0
+E-mail,10.0,Entressafra,917,27,614,69.0
+E-mail,10.0,Plantio (pico),1120,37,587,54.2

@@ -1,0 +1,11 @@
+categoria_motivo,chamados,pct_do_total,media_h_resolucao,pct_reabertura,horas_uteis_consumidas
+Atraso na entrega,1417,16.9,27.5,10.0,37082.0
+Troca / devolução,490,5.8,76.3,15.4,35228.0
+Cadastro / crédito,1019,12.2,31.2,5.3,29900.0
+Dúvida técnica,1580,18.8,17.7,5.6,26693.0
+Produto avariado,464,5.5,56.3,16.5,24253.0
+Cobrança / boleto,816,9.7,17.4,10.6,13497.0
+Nota fiscal,691,8.2,16.0,7.0,10655.0
+Não informado,305,3.6,26.3,7.8,7919.0
+Status do pedido,1108,13.2,6.1,3.0,6501.0
+Outros,492,5.9,10.9,5.1,5114.0
