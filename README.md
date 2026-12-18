@@ -229,4 +229,4 @@ Tudo é reproduzível: a semente fixa faz cada execução gerar exatamente os me
 
 ---
 
-**Autor:** [Seu nome] · [LinkedIn](https://www.linkedin.com/in/seu-perfil)
+**Autor:** [Rveigarv](https://github.com/Rveigarv)
